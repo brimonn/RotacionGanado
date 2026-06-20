@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="14dp"
+    android:layout_marginBottom="8dp"
+    android:background="#EEEEEE">
+
+    <View
+        android:id="@+id/viewColor"
+        android:layout_width="12dp"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="12dp"
+        android:background="#00FF00"/>
+
+    <TextView
+        android:id="@+id/txtFechaRotacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fecha"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

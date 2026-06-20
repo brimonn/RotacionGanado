@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/txtTituloRotacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estado del potrero"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:paddingBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnFecha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cambiar fecha de consulta" />
+
+    <TextView
+        android:id="@+id/txtEstado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estado: -"
+        android:textStyle="bold"
+        android:paddingTop="8dp"/>
+
+    <TextView
+        android:id="@+id/txtUltimaRotacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Última rotación: -"
+        android:textStyle="bold"
+        android:paddingTop="4dp"/>
+
+    <TextView
+        android:id="@+id/txtDias"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Días en potrero: -"
+        android:paddingBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnRegistrarRotacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registrar entrada de ganado" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerRotaciones"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>
